@@ -1,1 +1,1 @@
-![another wiki](https://github.com/vitoahmeny/Spoon-Knife/wiki/Another-wiki-page)
+[another wiki](https://github.com/vitoahmeny/Spoon-Knife/wiki/Another-wiki-page)
